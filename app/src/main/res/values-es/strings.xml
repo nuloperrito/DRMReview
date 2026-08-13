@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Revisión DRM</string>
+    <string name="dialog_title_drm_init">Inicialización de DRM</string>
+    <string name="dialog_message_drm_init">Consultando capacidades del HAL DRM de hardware, por favor espere...</string>
+    <string name="header_device_info">Información del Dispositivo</string>
+
+    <string-array name="device_info_description_list">
+        <item>Marca del dispositivo</item>
+        <item>Modelo del dispositivo</item>
+        <item>Hardware del dispositivo</item>
+        <item>Fabricante del Sistema en Chip</item>
+        <item>Modelo del Sistema en Chip</item>
+        <item>ID de compilación del firmware</item>
+        <item>Tipo de compilación del firmware</item>
+        <item>Huella digital de la compilación del firmware</item>
+        <item>Nivel del SDK de Android</item>
+        <item>Versión de lanzamiento de Android</item>
+        <item>ABIs de CPU compatibles</item>
+        <item>Decodificadores de vídeo acelerados por hardware</item>
+        <item>Perfiles HDR compatibles</item>
+        <item>Soporta Gama de Color Ancho</item>
+        <item>Tasas de refresco de pantalla compatibles</item>
+    </string-array>
+
+    <string-array name="widevine_description_list">
+        <item>Identificador único para el sistema DRM Widevine</item>
+        <item>Nivel del dispositivo que indica su capacidad para manejar recursos protegidos</item>
+        <item>Indica si se soporta salida analógica y su nivel de protección</item>
+        <item>Número máximo de sesiones DRM concurrentes soportadas</item>
+        <item>Versión de la API Criptográfica del OEM implementada en el dispositivo</item>
+    </string-array>
+
+    <string-array name="drm_description_list">
+        <item name="description_description">Nombre del sistema DRM instalado</item>
+        <item name="description_version">Versión del sistema DRM instalado</item>
+        <item name="description_vendor">Fabricante del sistema DRM instalado</item>
+        <item name="description_algorithm">Algoritmo de cifrado soportado por el sistema DRM</item>
+        <item name="description_security_level">Robustez del sistema DRM\nL1: Realiza descifrado y procesamiento de contenido en TEE\nL2: Realiza descifrado de contenido en TEE, pero el procesamiento fuera de él.\nL3: Otros, no definidos como TEE\nEl nivel de seguridad puede ser cambiado por el fabricante.\n*TEE: Entorno de Ejecución Confiable</item>
+        <item name="description_hdcp_level">Estado de soporte HDCP de la trayectoria de transmisión a un dispositivo que procesa contenido incluyendo un cable\n0: DESCONOCIDO\n1: No se soporta HDCP\n2: HDCP Ver 1.0\n3: HDCP versión 2.0 Tipo 1\n4: HDCP versión 2.1 Tipo 1\n5: HDCP versión 2.2 Tipo 1\n6: HDCP versión 2.3 Tipo 1\n2147483647: Sin salida digital\n*HDCP: Protección de Contenido Digital de Alto Ancho de Banda</item>
+    </string-array>
+
+    <string-array name="security_description_list">
+        <item name="security_level_unknown">Este valor puede ser ignorado.</item>
+        <item name="security_level_sw_secure_crypto">Cripto caja blanca = algoritmo criptográfico implementado en software\nverdadero: Gestión de claves DRM basada en caja blanca.\nfalso: La cripto caja blanca no lo realiza.</item>
+        <item name="security_level_sw_secure_decode">Cripto caja blanca = algoritmo criptográfico implementado en software\nverdadero: Gestión de claves DRM y decodificación de contenido basados en caja blanca.\nfalso: La cripto caja blanca no realiza estas operaciones.</item>
+        <item name="security_level_hw_secure_crypto">verdadero: Gestión de claves DRM y operación criptográfica basadas en hardware.\nfalso: El hardware NO realiza estas operaciones.</item>
+        <item name="security_level_hw_secure_decode">verdadero: Gestión de claves DRM, operación criptográfica y decodificación de contenido basadas en hardware.\nfalso: El hardware NO realiza estas operaciones.</item>
+        <item name="security_level_hw_secure_all">verdadero: Gestión de claves DRM, operación criptográfica, decodificación de contenido y manejo multimedia basados en hardware.\nfalso: El hardware NO realiza estas operaciones.</item>
+    </string-array>
+</resources>

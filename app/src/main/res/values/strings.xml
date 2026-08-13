@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">DRM review</string>
+    <string name="dialog_title_drm_init">DRM Initialization</string>
+    <string name="dialog_message_drm_init">Querying hardware DRM HAL capabilities, please wait...</string>
+    <string name="header_device_info">Device Information</string>
+    
+    <string-array name="uuid_list">
+        <item name="uuid_clearkey">1077efec-c0b2-4d02-ace3-3c1e52e2fb4b</item>
+        <item name="uuid_widevine">edef8ba9-79d6-4ace-a3c8-27dcd51d21ed</item>
+        <item name="uuid_playready">9a04f079-9840-4286-ab92-e65be0885f95</item>
+        <item name="uuid_fairplay">94ce86fb-07ff-4f43-adb8-93d2fa968ca2</item>
+    </string-array>
+
+    <string-array name="mime_list">
+        <item name="mime_mp4">video/mp4</item>
+        <item name="mime_webm">video/webm</item>    
+    </string-array>
+
+    <string-array name="device_info_index_list">
+        <item>BRAND</item>
+        <item>MODEL</item>
+        <item>HARDWARE</item>
+        <item>SOC MANUFACTURER</item>
+        <item>SOC MODEL</item>
+        <item>BUILD</item>
+        <item>BUILD TYPE</item>
+        <item>BUILD FINGERPRINT</item>
+        <item>SDK LEVEL</item>
+        <item>RELEASE</item>
+        <item>SUPPORTED ABI</item>
+        <item>SUPPORTED HARDWARE DECODER</item>
+        <item>SUPPORTED HDR TYPES</item>
+        <item>WIDE COLOR GAMUT</item>
+        <item>SUPPORTED REFRESH RATE (Hz)</item>
+    </string-array>
+
+    <string-array name="device_info_description_list">
+        <item>Device Brand</item>
+        <item>Device Model</item>
+        <item>Device Hardware</item>
+        <item>System on Chip Manufacturer</item>
+        <item>System on Chip Model</item>
+        <item>Firmware Build Display ID</item>
+        <item>Firmware Build Type</item>
+        <item>Firmware Build Fingerprint</item>
+        <item>Android SDK Level</item>
+        <item>Android Release Version</item>
+        <item>Supported CPU ABIs</item>
+        <item>Hardware Accelerated Video Decoders</item>
+        <item>Supported HDR Profiles</item>
+        <item>Supports Wide Color Gamut</item>
+        <item>Supported Display Refresh Rates</item>
+    </string-array>
+
+    <string-array name="widevine_index_list">
+        <item>SYSTEM ID</item>
+        <item>RESOURCE RATING TIER</item>
+        <item>ANALOG OUTPUT CAPABILITIES</item>
+        <item>MAX NUM OF SESSIONS</item>
+        <item>OEM CRYPTO API VERSION</item>
+    </string-array>
+
+    <string-array name="widevine_description_list">
+        <item>Unique identifier for the Widevine DRM system</item>
+        <item>Device tier indicating its capability to handle protected resources</item>
+        <item>Indicates if analog output is supported and its protection level</item>
+        <item>Maximum number of concurrent DRM sessions supported</item>
+        <item>Version of the OEM Crypto API implemented on the device</item>
+    </string-array>
+    
+    <string-array name="drm_index_list">
+        <item name="index_description">DESCRIPTION</item>
+        <item name="index_version">VERSION</item>
+        <item name="index_vendor">VENDOR</item>
+        <item name="index_algorithm">ALGORITHM</item>
+        <item name="index_security_level">SECURITY LEVEL</item>
+        <item name="index_hdcp_level">HDCP LEVEL:\nOn device/On transmission path</item>
+    </string-array>
+    <string-array name="drm_description_list">
+        <item name="description_description">Name of installed DRM system</item>
+        <item name="description_version">Version of installed DRM system</item>
+        <item name="description_vendor">Vendor of installed DRM system</item>
+        <item name="description_algorithm">Encryption algorithm supported by DRM system</item>
+        <item name="description_security_level">Robustness of DRM system\nL1: Perform content decryption and processing in TEE\nL2: Perform content decryption in TEE, but processing out of it.\nL3: Others, not defined as TEE\nThe security level may be changed by the vendor.\n*TEE: Trusted Execution Environment</item>
+        <item name="description_hdcp_level">HDCP support status of transmission path to a device processing content including a cable\n0: UNKNOWN\n1: HDCP is not supported\n2: HDCP Ver 1.0\n3: HDCP version 2.0 Type 1\n4: HDCP version 2.1 Type 1\n5: HDCP version 2.2 Type 1\n6: HDCP version 2.3 Type 1\n2147483647: No digital output\n*HDCP: High bandwidth Digital Content Protection</item>
+    </string-array>
+
+    <string-array name="security_index_list">
+        <item name="security_level_unknown">SECURITY_LEVEL_UNKNOWN</item>
+        <item name="security_level_sw_secure_crypto">SW_SECURE_CRYPTO</item>
+        <item name="security_level_sw_secure_decode">SW_SECURE_DECODE</item>
+        <item name="security_level_hw_secure_crypto">HW_SECURE_CRYPTO</item>
+        <item name="security_level_hw_secure_decode">HW_SECURE_DECODE</item>
+        <item name="security_level_hw_secure_all">HW_SECURE_ALL</item>
+    </string-array>
+    <string-array name="security_description_list">
+        <item name="security_level_unknown">This value may be ignored.</item>
+        <item name="security_level_sw_secure_crypto">Whitebox crypto = cryptographic algorithm implemented in software\ntrue: Whitebox based DRM key management.\nfalse:Whitebox crypto does not perform it.</item>
+        <item name="security_level_sw_secure_decode">Whitebox crypto = cryptographic algorithm implemented in software\ntrue: Whitebox based DRM key management and content decoding.\nfalse:Whitebox crypto does not perform these operations.</item>
+        <item name="security_level_hw_secure_crypto">true: Hardware based DRM key management and crypto operation.\nfalse: Hardware does NOT perform these operations.</item>
+        <item name="security_level_hw_secure_decode">true: Hardware based DRM key management, crypto operation and content decoding.\nfalse: Hardware does NOT perform these operations.</item>
+        <item name="security_level_hw_secure_all">true: Hardware based DRM key management, crypto operation, content decoding, media handling.\nfalse: Hardware does NOT perform these operations.</item>
+    </string-array>
+</resources>

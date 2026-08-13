@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">DRM資訊檢閱</string>
+    <string name="dialog_title_drm_init">DRM 初始化</string>
+    <string name="dialog_message_drm_init">正在查詢硬體 DRM HAL 功能。請稍候...</string>
+    <string name="header_device_info">設備資訊</string>
+
+    <string-array name="device_info_description_list">
+        <item>設備品牌名稱</item>
+        <item>設備型號名稱</item>
+        <item>設備硬體名稱</item>
+        <item>SoC（系統晶片）製造商</item>
+        <item>SoC（系統晶片）型號名稱</item>
+        <item>韌體建置的顯示器 ID</item>
+        <item>韌體建置類型</item>
+        <item>韌體建置指紋</item>
+        <item>Android SDK 版本級別</item>
+        <item>Android 發行版本</item>
+        <item>支援的 CPU ABI</item>
+        <item>支援硬體加速的視訊解碼器</item>
+        <item>支援的 HDR 畫質檔 (Profile)</item>
+        <item>是否支援廣色域 (Wide Color Gamut)</item>
+        <item>顯示器支援的更新率 (Refresh Rate)</item>
+    </string-array>
+
+    <string-array name="widevine_description_list">
+        <item>Widevine DRM 系統的唯一識別碼</item>
+        <item>表示處理受保護資源設備能力的等級 (Tier)</item>
+        <item>是否支援類比輸出及其保護級別</item>
+        <item>同時支援的最大 DRM 會話數</item>
+        <item>設備實裝的 OEM Crypto API 版本</item>
+    </string-array>
+
+    <string-array name="drm_description_list">
+        <item name="description_description">已安裝的 DRM 系統名稱</item>
+        <item name="description_version">已安裝的 DRM 系統版本</item>
+        <item name="description_vendor">已安裝的 DRM 系統提供商</item>
+        <item name="description_algorithm">DRM 系統支援的加密演算法</item>
+        <item name="description_security_level">DRM 系統的安全性等級\nL1: 在被視為 TEE 的環境中解密和播放內容。\nL2: 在被視為 TEE 的環境中解密，並在 TEE 外播放。\nL3: 不被視為 TEE 的環境。\n最終，安全等級可能會因供應商 (VENDOR) 的需求而改變。\n*TEE: 可信執行環境 (Trusted Execution Environment)</item>
+        <item name="description_hdcp_level">構成至內容播放設備路徑的器材（包含線材）的 HDCP 相容性\n0: 未知 (UNKNOWN)\n1: 不支援 HDCP\n2: HDCP Ver 1.0\n3: HDCP version 2.0 Type 1\n4: HDCP version 2.1 Type 1\n5: HDCP version 2.2 Type 1\n6: HDCP version 2.3 Type 1\n2147483647: 無數位輸出\n*HDCP: 高頻寬數位內容保護 (High bandwidth Digital Content Protection)</item>
+    </string-array>
+
+    <string-array name="security_description_list">
+        <item name="security_level_unknown">此值可忽略。</item>
+        <item name="security_level_sw_secure_crypto">true: 透過白盒加密方式進行 DRM 金鑰管理\nfalse: 不支援相應處理。\n*白盒加密方式 = 實作於軟體中的加密演算法</item>
+        <item name="security_level_sw_secure_decode">true: 透過白盒加密方式進行 DRM 金鑰管理和內容解密\nfalse: 不支援相應處理。\n*白盒加密方式 = 實作於軟體中的加密演算法</item>
+        <item name="security_level_hw_secure_crypto">true: 硬體層級的 DRM 金鑰管理和加密處理\nfalse: 不支援相應處理。</item>
+        <item name="security_level_hw_secure_decode">true: 硬體層級的 DRM 金鑰管理、加密處理和內容解密\nfalse: 不支援相應處理。</item>
+        <item name="security_level_hw_secure_all">true: 硬體層級的 DRM 金鑰管理、加密處理、內容解密和媒體處理\nfalse: 不支援相應處理。</item>
+    </string-array>
+</resources>
